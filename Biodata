@@ -1,0 +1,10 @@
+public class Biodata {
+            public static void main(String args[])
+{
+            System.out.println("Nama : Tio Wahyu Nugroho");
+            System.out.println("Gender : Laki laki");
+            System.out.println("NIM : 250605110011");
+            System.out.println("Tanggal Lahir : 03 November 2006");
+}
+
+}
